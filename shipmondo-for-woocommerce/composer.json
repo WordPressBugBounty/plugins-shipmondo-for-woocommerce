@@ -1,0 +1,22 @@
+{
+  "name": "shipmondo/shipmondo-for-woocommerce",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "Shipmondo\\": "app/"
+    }
+  },
+  "require-dev": {
+    "carthage-software/mago": "1.0.0-rc.3",
+    "php-stubs/woocommerce-stubs": "^10.3.5",
+    "php-stubs/woocommerce-subscriptions-stubs": "^8.1",
+    "php-stubs/wordpress-stubs": "^6.8.3",
+    "php-stubs/wordpress-tests-stubs": "^6.8.0",
+    "phpstan/phpstan": "^2.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "carthage-software/mago": true
+    }
+  }
+}

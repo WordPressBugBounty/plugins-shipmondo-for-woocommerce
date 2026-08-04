@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: Shipmondo for WooCommerce 1.0.5\n"
+"Project-Id-Version: Shipmondo for WooCommerce 1.0.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shipmondo-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-04-30T09:39:36+00:00\n"
+"POT-Creation-Date: 2026-08-04T09:01:26+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: shipmondo-for-woocommerce\n"
@@ -33,6 +33,7 @@ msgstr ""
 #: shipmondo.php
 #: plugin/controllers/controller.settings.php:120
 #: plugin/controllers/controller.settings.php:121
+#: plugin/controllers/controller.settings.php:292
 #: plugin/shipping-methods/class.shipmondo.php:51
 msgid "Shipmondo"
 msgstr ""
@@ -120,6 +121,15 @@ msgstr ""
 msgid "Service point is missing"
 msgstr ""
 
+#: lib/class.plugin-init.php:59
+msgid "https://shipmondo.com/contact"
+msgstr ""
+
+#: lib/class.plugin-init.php:61
+#: lib/class.plugin-init.php:63
+msgid "Support"
+msgstr ""
+
 #: plugin/controllers/controller.business.php:33
 msgid "The company name is required."
 msgstr ""
@@ -167,26 +177,40 @@ msgstr ""
 msgid "Show Service Points in:"
 msgstr ""
 
-#: plugin/controllers/controller.settings.php:215
+#: plugin/controllers/controller.settings.php:217
 msgid "Could not connect to Shipmondo. Please check your key!"
 msgstr ""
 
-#: plugin/controllers/controller.settings.php:235
+#: plugin/controllers/controller.settings.php:237
 msgid "Modal"
 msgstr ""
 
-#: plugin/controllers/controller.settings.php:239
+#: plugin/controllers/controller.settings.php:241
 msgid "Drop Down"
 msgstr ""
 
-#: plugin/controllers/controller.settings.php:261
+#: plugin/controllers/controller.settings.php:263
 #: templates/admin/invalid-google-maps-key-notice.php:12
 #: templates/admin/invalid-shipping-module-key-notice.php:12
 msgid "Shipmondo: "
 msgstr ""
 
-#: plugin/controllers/controller.settings.php:263
+#: plugin/controllers/controller.settings.php:265
 msgid "Two difference Shipmondo plugins are active. Please disable one of them before allowing orders."
+msgstr ""
+
+#. translators: 1: Shipmondo 2:: five star
+#: plugin/controllers/controller.settings.php:288
+#, php-format
+msgid "✨ Are you happy with %1$s and our support? Please leave us a %2$s review. Thanks in advance!"
+msgstr ""
+
+#: plugin/controllers/controller.settings.php:295
+msgid "https://wordpress.org/support/plugin/shipmondo-for-woocommerce/reviews?rate=5#new-post"
+msgstr ""
+
+#: plugin/controllers/controller.settings.php:299
+msgid "five star"
 msgstr ""
 
 #: plugin/controllers/controller.shipping-methods.php:40
@@ -430,20 +454,20 @@ msgstr ""
 msgid "(free)"
 msgstr ""
 
-#: plugin/shipping-methods/class.shipmondo.php:759
+#: plugin/shipping-methods/class.shipmondo.php:757
 msgid "Service point is selected during checkout"
 msgstr ""
 
-#: plugin/shipping-methods/class.shipmondo.php:776
-#: plugin/shipping-methods/class.shipmondo.php:794
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:272
+#: plugin/shipping-methods/class.shipmondo.php:774
+#: plugin/shipping-methods/class.shipmondo.php:792
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:288
 msgid "Please enter the shipping address to see available service points"
 msgstr ""
 
-#: plugin/shipping-methods/class.shipmondo.php:822
-#: plugin/shipping-methods/class.shipmondo.php:842
-#: plugin/shipping-methods/class.shipmondo.php:851
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:275
+#: plugin/shipping-methods/class.shipmondo.php:820
+#: plugin/shipping-methods/class.shipmondo.php:840
+#: plugin/shipping-methods/class.shipmondo.php:849
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:291
 msgid "No service point available"
 msgstr ""
 
@@ -494,7 +518,7 @@ msgstr ""
 #: resources/blocks/service-point-selector/components/selectors/dropdown/Dropdown.js:23
 #: resources/blocks/service-point-selector/components/selectors/modal/components/GoogleMapMarker.js:27
 #: resources/blocks/service-point-selector/components/selectors/modal/components/ServicePointList.js:22
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:256
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:272
 #: resources/blocks/service-point-selector/edit.js:28
 #, php-format,js-format
 msgid "%1$s, %2$s %3$s"
@@ -507,7 +531,7 @@ msgstr ""
 #: resources/blocks/service-point-selector/components/selectors/dropdown/Dropdown.js:31
 #: resources/blocks/service-point-selector/components/selectors/modal/components/GoogleMapMarker.js:35
 #: resources/blocks/service-point-selector/components/selectors/modal/components/ServicePointList.js:29
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:264
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:280
 #: resources/blocks/service-point-selector/edit.js:36
 msgid "km"
 msgstr ""
@@ -517,7 +541,7 @@ msgstr ""
 #: templates/service-point-selection/modal/content.php:80
 #: templates/service-point-selection/modal/selection-button.php:54
 #: resources/blocks/service-point-selector/components/selectors/modal/Modal.js:55
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:287
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:303
 #: resources/blocks/service-point-selector/edit.js:43
 msgid "Powered by Shipmondo"
 msgstr ""
@@ -543,7 +567,7 @@ msgstr ""
 msgid "Please select a service point"
 msgstr ""
 
-#: resources/blocks/service-point-selector/components/ServicePointSelector.js:230
+#: resources/blocks/service-point-selector/components/ServicePointSelector.js:246
 #: resources/blocks/service-point-selector/edit.js:10
 msgid "Service Point"
 msgstr ""

@@ -35,5 +35,33 @@ class PluginInit
         $plugin_class = __NAMESPACE__ . '\Plugin\Plugin';
 
         new $plugin_class(__NAMESPACE__, static::$plugin_file);
+
+        add_filter('plugin_row_meta', [static::class, 'plugin_row_meta'], 10, 2);
+    }
+
+    public static function plugin_row_meta($links, $file)
+    {
+        if (SHIPMONDO_PLUGIN_BASENAME !== $file) {
+            return $links;
+        }
+
+        if (!is_array($links)) {
+            return $links;
+        }
+
+        return array_merge($links, ['support' => self::support_url()]);
+    }
+
+    private static function support_url()
+    {
+        return (
+            '<a href="'
+            . esc_url(__('https://shipmondo.com/contact', 'shipmondo-for-woocommerce'))
+            . '" aria-label="'
+            . esc_attr__('Support', 'shipmondo-for-woocommerce')
+            . '">'
+            . esc_html__('Support', 'shipmondo-for-woocommerce')
+            . '</a>'
+        );
     }
 }

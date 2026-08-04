@@ -67,11 +67,11 @@ export default function ServicePointSelector({ shippingPackage, checkoutExtensio
       setValidationErrors({
         shipmondo_service_point: {
           message: __('Please select a service point', 'shipmondo-for-woocommerce'),
-          hidden: true,
+          hidden: false,
         },
       });
     }
-  }, [servicePoint]);
+  }, [servicePoint, isServicePointDelivery]);
 
   const { getValidationError } = useSelect((select) => select(VALIDATION_STORE_KEY), []);
 
@@ -127,6 +127,19 @@ export default function ServicePointSelector({ shippingPackage, checkoutExtensio
 
   async function getServicePoints() {
     if (!isServicePointDelivery) {
+      setApiLoader(false);
+      setServicePoints([]);
+      return;
+    }
+
+    if (!shippingPackage?.destination?.country) {
+      setApiLoader(false);
+      setServicePoints([]);
+      return;
+    }
+
+    if (!shippingPackage?.destination?.postcode) {
+      setApiLoader(false);
       setServicePoints([]);
       return;
     }
@@ -138,17 +151,25 @@ export default function ServicePointSelector({ shippingPackage, checkoutExtensio
       method: 'GET',
       // Disables automatic response body parsing
       parse: false,
-    }).then(async (response) => {
-      if (response.status >= 400) {
-        throw new Error('Received error status code: ' + response.status);
-      }
+    })
+      .then(async (response) => {
+        if (response.status >= 400) {
+          setApiLoader(false);
 
-      /** @type {ShipmondoServicePoint[]} */
-      const body = await response.json();
+          throw new Error(`Received error status code: ${response.status}`);
+        }
 
-      setServicePoints(body);
-      setApiLoader(false);
-    });
+        /** @type {ShipmondoServicePoint[]} */
+        const body = await response.json();
+
+        setServicePoints(body);
+        setApiLoader(false);
+      })
+      .catch((error) => {
+        setApiLoader(false);
+
+        throw error;
+      });
   }
 
   useEffect(() => {
@@ -206,14 +227,10 @@ export default function ServicePointSelector({ shippingPackage, checkoutExtensio
 
   const selectorType = settings.selector_type ?? 'dropdown';
 
-  let selector = null;
-
-  if (selectorType === 'dropdown') {
-    selector = (
+  const selector =
+    selectorType === 'dropdown' ? (
       <Dropdown servicePoints={servicePoints} selectedServicePoint={servicePoint} onSelect={selectServicePoint} />
-    );
-  } else {
-    selector = (
+    ) : (
       <Modal
         servicePoints={servicePoints}
         selectedServicePoint={servicePoint}
@@ -222,7 +239,6 @@ export default function ServicePointSelector({ shippingPackage, checkoutExtensio
         mapsSettings={settings.maps_settings}
       />
     );
-  }
 
   return (
     <div className={'shipmondo_service_point_selection'}>

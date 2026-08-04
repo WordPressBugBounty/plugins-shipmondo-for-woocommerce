@@ -1,6 +1,6 @@
 {
   "name": "shipmondo-for-woocommerce",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Shipmondo for WooCommerce",
   "scripts": {
     "prod": "npm run build",
@@ -15,10 +15,22 @@
     "@woocommerce/settings": "^1.0.0",
     "@woocommerce/tracks": "^1.4.0",
     "@wordpress/api-fetch": "^7.44.0",
+    "@wordpress/blocks": "^15.25.0",
+    "@wordpress/data": "^10.52.0",
     "@wordpress/scripts": "^31.5.0",
+    "@wordpress/url": "^4.52.0",
     "eslint-plugin-jsdoc": "^62.9.0"
   },
   "dependencies": {
     "@vis.gl/react-google-maps": "^0.9.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true,
+    "core-js-pure@3.40.0": true,
+    "core-js@2.6.12": true,
+    "core-js@3.40.0": true,
+    "fsevents@2.3.2": true,
+    "fsevents@2.3.3": true,
+    "unrs-resolver@1.11.1": true
   }
 }

@@ -198,6 +198,8 @@ class SettingsController
             'ShipmondoPluginPage',
             'shipmondo_pluginPage_section'
         );
+
+        add_filter('admin_footer_text', [static::class, 'admin_footer_text'], 1);
     }
 
     public static function settings_section_callback(): void
@@ -267,5 +269,35 @@ class SettingsController
                 ['type' => 'error', 'dismissible' => false]
             );
         }
+    }
+
+    public static function admin_footer_text($footer_text)
+    {
+        $current_screen = get_current_screen();
+
+        if ($current_screen instanceof \WP_Screen === false) {
+            return $footer_text;
+        }
+
+        if ($current_screen->id !== 'woocommerce_page_shipmondo') {
+            return $footer_text;
+        }
+
+        return sprintf('<span id="footer-thankyou">%s</span>', sprintf(
+            /* translators: 1: Shipmondo 2:: five star */
+            __(
+                '✨ Are you happy with %1$s and our support? Please leave us a %2$s review. Thanks in advance!',
+                'shipmondo-for-woocommerce'
+            ),
+            sprintf('<strong>%s</strong>', esc_html__('Shipmondo', 'shipmondo-for-woocommerce')),
+            sprintf(
+                '<a href="%s" target="_blank">%s</a>',
+                __(
+                    'https://wordpress.org/support/plugin/shipmondo-for-woocommerce/reviews?rate=5#new-post',
+                    'shipmondo-for-woocommerce'
+                ),
+                esc_html__('five star', 'shipmondo-for-woocommerce')
+            )
+        ));
     }
 }

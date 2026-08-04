@@ -2,10 +2,10 @@
 
 Plugin URI: https://shipmondo.com
 Tags: shipmondo, shipping, pakkeshop, fragt, pakkelabels
-Requires at least: 6.2
+Requires at least: 6.4
 Requires PHP: 7.3
-Tested up to: 6.9
-Stable tag: 1.0.5
+Tested up to: 7.0
+Stable tag: 1.0.6
 License: GPLv2
 Contributors: shipmondo
 
@@ -167,17 +167,23 @@ The data is necessary to visually present service point locations on a map, impr
 
 == Changelog ==
 
+= 1.0.6 =
+* Test plugin with Wordpress version v7.0.
+* Test plugin with WooCommerce version v10.9.
+* Change minimum Wordpress version to v6.4.
+* Fixed an issue where service point validation wasn't cleared correctly when using local pickup.
+
 = 1.0.5 =
-* Cache external api falls in Wordpress Object Cache
+* Cache external API calls using Wordpress Object Cache.
 
 = 1.0.4 =
-* Carrier options are now sorted in settings
+* Carrier options are now sorted in settings.
 
 = 1.0.3 =
-* Various minor bug fixes
+* Various minor bug fixes.
 
 = 1.0.2 =
-* Support postcode and state in shipping zones
+* Support postcode and state in shipping zones.
 
 = 1.0.1 =
 * Fixed a bug that occurred when no service point types were found.

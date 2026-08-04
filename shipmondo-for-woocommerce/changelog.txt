@@ -1,3 +1,32 @@
+## [trunk]
+
+### 🚀 Features
+
+- Custom admin footer text (#203)
+- Add link to support on plugin page (#202)
+
+### 🐛 Bug Fixes
+
+- _(frontend)_ Clear validation errors when not shipmondo sp (#204)
+- _(eligibleFreeShipping)_ Use correct coupon method (#192)
+
+### 💼 Other
+
+- _(deps-dev)_ Bump php-stubs/wordpress-tests-stubs (#206)
+- Update translation hint for footer (#205)
+- _(deps-dev)_ Bump php-stubs/wordpress-tests-stubs (#185)
+- _(deps)_ Bump actions/setup-node from 6 to 7 (#195)
+- _(deps-dev)_ Bump phpstan/phpstan from 2.1.50 to 2.2.6 (#189)
+- _(deps-dev)_ Bump php-stubs/woocommerce-stubs from 10.7.0 to 10.9.4 (#190)
+- _(deps)_ Bump actions/checkout from 6 to 7 (#188)
+
+### ⚙️ Miscellaneous Tasks
+
+- Prepare v1.0.6 (#207)
+- Bump WC tested to v10.9 (#194)
+- Bump minimum WP version to 6.4 (#193)
+- Update Wordpress tested version to 7.0 (#179)
+
 ## [1.0.5] - 2026-04-30
 
 ### 🚀 Features

@@ -602,12 +602,10 @@ class Shipmondo extends \WC_Shipping_Method
             $this->get_instance_option('enable_free_shipping_with_coupon') === 'yes'
             && !empty($package['applied_coupons'])
         ) {
-            $woo_version = LegacyController::getWooCommerceVersion();
-
             foreach ((array) $package['applied_coupons'] as $coupon) {
                 $obj = new \WC_Coupon($coupon);
 
-                if ($woo_version < '3.0.0') {
+                if (LegacyController::checkWooCommerceVersion('3.0.0', '<')) {
                     return $obj->enable_free_shipping();
                 } else {
                     return $obj->get_free_shipping();

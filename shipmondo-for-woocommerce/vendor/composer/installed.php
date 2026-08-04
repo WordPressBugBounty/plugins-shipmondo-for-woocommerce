@@ -3,7 +3,7 @@
         'name' => 'shipmondo/shipmondo-for-woocommerce',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '77e27a8ddef183e47f4fdbc313f2ef5f8b458807',
+        'reference' => '5513680fa2716a074362a772f9b2d7bea255c221',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'shipmondo/shipmondo-for-woocommerce' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '77e27a8ddef183e47f4fdbc313f2ef5f8b458807',
+            'reference' => '5513680fa2716a074362a772f9b2d7bea255c221',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

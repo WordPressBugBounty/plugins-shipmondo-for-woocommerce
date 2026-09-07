@@ -9,7 +9,7 @@
   "require-dev": {
     "carthage-software/mago": "1.0.0-rc.3",
     "php-stubs/woocommerce-stubs": "^10.3.5",
-    "php-stubs/woocommerce-subscriptions-stubs": "^8.1",
+    "php-stubs/woocommerce-subscriptions-stubs": "^9.1",
     "php-stubs/wordpress-stubs": "^6.8.3",
     "php-stubs/wordpress-tests-stubs": "^7.0.0",
     "phpstan/phpstan": "^2.1"

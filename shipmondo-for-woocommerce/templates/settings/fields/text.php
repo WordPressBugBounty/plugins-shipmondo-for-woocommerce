@@ -14,7 +14,7 @@ if (!defined('ABSPATH')) {
 
 <input
     type='text'
-    name='<?php echo esc_attr($name); ?>>'
+    name='<?php echo esc_attr($name); ?>'
     value='<?php echo esc_attr($value); ?>'
     style="width: 400px; max-width: 100%;<?php echo
         isset($error_message) && is_string($error_message) && strlen($error_message) !== 0 ? ' border-color: red;' : ''

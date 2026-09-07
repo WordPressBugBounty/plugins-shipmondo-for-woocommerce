@@ -4,16 +4,16 @@
  * Plugin Name: Shipmondo for WooCommerce
  * Plugin URI: https://help.shipmondo.com/en/articles/2032087-woocommerce-shipping-module-setup
  * Description: Shipping for WooCommerce. Choose from over 50 carriers, such as Bring, DHL, GLS, and PostNord.
- * Version: 1.0.6
+ * Version: 1.0.8
  * Text Domain: shipmondo-for-woocommerce
  * Domain Path: /languages
  * Author: Shipmondo
  * Author URI: https://shipmondo.com
  * Requires at least: 6.4
- * Tested up to: 7.0
+ * Tested up to: 7.1
  * Requires PHP: 7.3
  * WC requires at least: 8.0
- * WC tested up to: 10.9
+ * WC tested up to: 11.0
  * License: GPLv2
  * Requires Plugins: woocommerce
  */

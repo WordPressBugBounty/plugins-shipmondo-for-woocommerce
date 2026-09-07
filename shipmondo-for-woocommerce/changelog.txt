@@ -1,5 +1,41 @@
 ## [trunk]
 
+### 🐛 Bug Fixes
+
+- Remove double angle bracket (#230)
+
+### 💼 Other
+
+- _(deps-dev)_ Bump eslint-plugin-jsdoc from 64.2.1 to 64.3.3 (#232)
+- _(deps-dev)_ Bump phpstan/phpstan from 2.2.9 to 2.2.12 (#231)
+- _(deps-dev)_ Bump php-stubs/wordpress-tests-stubs (#223)
+- _(deps-dev)_ Bump phpstan/phpstan from 2.2.8 to 2.2.9 (#222)
+
+### ⚙️ Miscellaneous Tasks
+
+- Release v1.0.8 (#233)
+
+## [1.0.7] - 2026-08-24
+
+### 💼 Other
+
+- _(deps-dev)_ Bump eslint-plugin-jsdoc from 62.9.0 to 64.2.1 (#216)
+- _(deps-dev)_ Bump @wordpress/blocks from 15.25.0 to 15.26.0 (#219)
+- _(deps-dev)_ Bump @wordpress/data from 10.52.0 to 10.53.0 (#218)
+- _(deps-dev)_ Bump @wordpress/url from 4.52.0 to 4.53.0 (#220)
+- _(deps-dev)_ Bump @wordpress/api-fetch from 7.44.0 to 7.53.0 (#213)
+- _(deps-dev)_ Bump phpstan/phpstan from 2.2.6 to 2.2.8 (#210)
+- _(deps-dev)_ Bump php-stubs/woocommerce-subscriptions-stubs (#209)
+- _(deps-dev)_ Bump php-stubs/wordpress-tests-stubs (#208)
+
+### ⚙️ Miscellaneous Tasks
+
+- Prepare v1.0.7 (#221)
+- Test with WooCommerce v11.0 (#215)
+- Test plugin with Wordpress 7.1 (#214)
+
+## [1.0.6] - 2026-08-04
+
 ### 🚀 Features
 
 - Custom admin footer text (#203)
